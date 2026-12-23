@@ -1,0 +1,37 @@
+Fader Voice Changer | prototype credits
+
+Streaming conversion
+The four files under models/ are unmodified from kiarina/MeanVC2-ONNX,
+revision 2db97430c6e315a819daa30e255e14615205a3d1, Apache 2.0.
+https://huggingface.co/kiarina/MeanVC2-ONNX
+https://huggingface.co/ASLP-lab/MeanVC2
+See MeanVC2-NOTICE and MeanVC2-Apache-2.0.txt. Component terms and
+disclaimers are included in this folder. The native inference loop is an
+adaptation of the reference by kiarina (Copyright 2026 kiarina) and the
+MeanVC2 authors. See Streaming-NOTICE. The C++ version uses native ONNX
+sessions, precomputed timbre memory, variable first block and a Rust host.
+https://github.com/kiarina/meanvc2_onnx/tree/2285344b29d23a1a76d8032a12fe38f5dbe21de4
+
+Voice references
+ExNihilus synthetic references, revision 5103f8988ee936525fbfb6dc10061bbabd1d584e.
+https://huggingface.co/ExNihilus/qwen3-tts-reference-voices
+CC0 1.0. Only the derived voice profiles are included. Names are UI aliases.
+Voices-NOTICE.md, Voices-LICENSE.txt and voices.json describe the originals.
+The reference voice codes retain the original language and gender labels.
+A voice profile contains speaker and timbre features computed offline using
+the GTM graph and a CC BY-SA 3.0 speaker encoder (see MeanVC2-NOTICE).
+Neither build-time model is included. The profile binaries are provided
+under CC BY-SA 3.0 to the extent any rights apply to those features.
+https://creativecommons.org/licenses/by-sa/3.0/
+The manifest describes upstream assets, including build-only data.
+
+Runtime
+Microsoft ONNX Runtime 1.31.1 Windows x64 CPU, MIT.
+https://github.com/microsoft/onnxruntime/releases/tag/v1.31.1
+See ORT-LICENSE and ORT-ThirdPartyNotices.txt.
+Rust dependency notices are in Rust.txt. Adobe Source Sans 3 is included
+under SIL OFL 1.1 in Fonts/LICENSE.md.
+
+Use only voices and recordings you have permission to use. The upstream
+model requires consent for any individuals being converted or referenced.
+No endorsement by any upstream author is implied.
