@@ -11,6 +11,7 @@
 <p align="center">
   <a href="https://github.com/schnoze0/fader/releases/latest"><strong>Download Fader</strong></a>
   &nbsp; · &nbsp; <a href="Readme.txt">User guide</a>
+  &nbsp; · &nbsp; <a href="#troubleshooting">Troubleshooting</a>
   &nbsp; · &nbsp; <a href="https://github.com/schnoze0/fader/issues">Report an issue</a><br>
   <sub>Tested on Windows 10 and 11 · 64-bit only</sub>
 </p>
@@ -32,11 +33,29 @@
 
 1. Download **Fader-Setup.exe** from the [Releases page](https://github.com/schnoze0/fader/releases). Choose a writable folder.
 2. If [VB-CABLE](https://vb-audio.com/Cable/) is missing, setup downloads and verifies the driver. Approve the VB-Audio installer and restart Windows after installing the driver.
-3. Open Fader and choose your physical microphone. You can install or skip the optional voice pack on first launch.
-4. Select **Fader Microphone** as the input in your game, chat app, or recording software. If Windows kept the original device name, select **CABLE Output**.
-5. Drop audio files or a folder onto the soundboard. Click a pad to play it or assign a shortcut. Use headphones for loopback.
+3. Open Fader and choose your **physical microphone** under **Microphone**. You can install or skip the optional voice pack on first launch.
+4. Open **Windows Settings → System → Sound** and check both devices below.
+
+| Windows sound setting | Choose |
+| --- | --- |
+| **Output** (what you hear) | Your usual **headphones or speakers** |
+| **Input** (what others hear) | **Fader Microphone** as your default microphone |
+
+In Discord, your game, or your recording app, choose **Fader Microphone** as the input or use **Default** if it follows Windows. If the microphone still appears as **CABLE Output**, select that name.
+
+**Keep Fader running** while using the soundboard or voice changer. You can close the window and choose **Minimize to tray**. Choosing **Exit** stops the mix.
+
+Drop a clip onto the soundboard and click it. The **Output** meter in Fader should move.
 
 The **Fader-Windows.zip** download contains the portable mixer without the voice pack. Extract the entire ZIP and run `fader.exe`. The virtual microphone still requires VB-CABLE on each PC. GitHub's automatic source archives are for building the app.
+
+## Troubleshooting
+
+**Lost sound after installing VB-CABLE?** Windows may have switched your default playback device to **CABLE Input**. Go to **Settings → System → Sound → Output** and select your headphones or speakers again. If only one app is quiet, check its output setting too.
+
+**Friends hear your normal voice but no clips or effects?** Your app may be using your physical mic directly. Keep Fader open, set **Fader Microphone** as the default **Input** in Windows, then select it directly in the app. For voice effects, choose a voice and click **Turn On** each time you launch Fader.
+
+**Mic went silent after you quit Fader?** Reopen Fader or switch your input back to your physical microphone in Windows and your chat app.
 
 ## What you can do
 

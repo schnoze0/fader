@@ -1,18 +1,60 @@
 Fader for Windows x64
 
-Setup and first launch use the Windows display language, with English as
-the fallback. A saved language in Settings takes priority in Fader.
-
+Install Fader
 Run Fader-Setup.exe in the folder where you want Fader. If other
 files are present, setup suggests a Fader subfolder. You can change
 the location. Choose a writable folder, including on a removable drive.
+
+If VB-CABLE is missing, setup downloads and verifies the driver.
+Approve the VB-Audio installer and restart Windows after installation.
+If the driver step fails, choose Retry in setup.
+
+Open fader.exe or use the desktop shortcut. The mixer starts automatically.
 On first launch choose Install or Skip for the optional voice changer.
-Setup stages a temporary compressed pack for offline installation.
-After your choice it is removed. To add voices later use the Voice
+
+Set up your sound
+1. In Fader, choose your real microphone under Microphone. If you only
+   want to play clips, choose Soundboard only.
+2. Open Windows Settings > System > Sound. Check both devices.
+   Output (what you hear)       Choose your headphones or speakers.
+   Input (what others hear)     Set Fader Microphone as the default mic.
+3. In Discord, your game or your recording app, select Fader Microphone
+   as the input. Default also works if the app follows Windows.
+   If the mic still appears as CABLE Output, use that name.
+4. Keep Fader running to use the soundboard or voice changer. Click X
+   and choose Minimize to tray to keep mixing in the background.
+
+Troubleshooting
+Lost sound after installing VB-CABLE?
+Windows may have switched your default playback device to CABLE Input.
+Go to Settings > System > Sound > Output and select your usual headphones
+or speakers again. If only one app is quiet, check its output setting too.
+
+Friends hear your normal voice but no clips or effects?
+Make sure Fader is running. Play a clip and watch the Output meter in
+Fader. If it moves, check that Fader Microphone is the default Input in
+Windows and select it directly in your chat app or game. Keep your real
+mic selected inside Fader. For voice effects, choose a voice and click
+Turn On each time you launch Fader.
+
+Mic went silent after you quit Fader?
+Reopen Fader or switch the input back to your real microphone in Windows
+and your chat app.
+
+Installation options and updates
+Setup and first launch use the Windows display language, with English as
+the fallback. A saved language in Settings takes priority in Fader.
+Setup saves a temporary voice pack for offline installation and removes
+it after you choose Install or Skip. To add voices later use the Voice
 changer tab and select the matching Fader-Setup.exe if prompted.
 To update, close Fader and select its existing folder. Setup keeps your
 settings, sounds and shortcuts and updates installed voices automatically.
 The portable Fader-Windows.zip contains the base mixer only.
+For the ZIP, extract everything and open fader.exe. If this PC needs
+VB-CABLE, run Fader-Setup.exe and select the extracted folder.
+
+VB-CABLE is donationware from VB-Audio at https://vb-audio.com/Cable/
+Consult VB-Audio before integrating its driver into a distributed installer.
 
 Adding sounds
 Choose Add sounds > Audio files or Choose folder. You can also drag files
@@ -55,19 +97,8 @@ references, not translation. Use only with consent.
 While loading or on a conversion failure, mic audio is silent. Turn Off restores
 your normal microphone and unloads AI. Each launch starts with AI off.
 
-Run fader.exe or use the optional desktop shortcut. Setup downloads and
-verifies the official VB-CABLE package when needed. Approve the driver
-installation, follow the VB-Audio prompts, then restart Windows before
-opening Fader. If the driver step fails, use Retry in setup.
-For the ZIP, extract everything and open fader.exe. If this PC needs
-VB-CABLE, run Fader-Setup.exe and select the extracted folder.
-
-VB-CABLE is donationware from VB-Audio at https://vb-audio.com/Cable/
-Consult VB-Audio before integrating its driver into a distributed installer.
-
-The mixer starts automatically. Choose your mic in Fader. In your voice app,
-select Fader Microphone (VB-Audio Virtual Cable), or the name shown
-in the Fader header. Choose headphones in Loopback and turn it on.
+Loopback (optional)
+To hear your own mix, choose headphones in Loopback and turn it on.
 Direct mix monitors the final post-limiter signal with less delay.
 Virtual mic monitors the recording endpoint, including other apps.
 Loopback starts off and remembers its level. Set -60 dB for silence.
