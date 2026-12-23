@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 960 158" width="960" height="158" role="img" aria-labelledby="title">
+  <title id="title">Fader — a pink cat in lilac headphones between two pastel sound waves</title>
+  <defs>
+    <radialGradient id="sky" r="76%">
+      <stop stop-color="#39304d"/>
+      <stop offset="1" stop-color="#191722"/>
+    </radialGradient>
+    <linearGradient id="spectrum" gradientUnits="userSpaceOnUse" x1="42" x2="271">
+      <stop stop-color="#8ce4d4" stop-opacity=".3"/>
+      <stop offset=".44" stop-color="#bda5fc"/>
+      <stop offset="1" stop-color="#ffb1d4"/>
+    </linearGradient>
+    <path id="wave" stroke="url(#spectrum)" stroke-width="6" stroke-linecap="round"
+      d="M45 78v2 M57 75v8 M69 71v16 M81 76v6 M93 69v20 M105 61v36 M117 71v16 M129 75v8 M141 68v22 M153 55v48 M165 42v74 M177 57v44 M189 71v16 M201 66v26 M213 52v54 M225 62v34 M237 72v14 M249 75v8 M261 78v2"/>
+    <path id="star" d="M0-10Q1-1 9 0Q1 1 0 10Q-1 1-9 0Q-1-1 0-10Z"/>
+  </defs>
+  <rect width="960" height="158" rx="24" fill="url(#sky)"/>
+  <use xlink:href="#wave"/>
+  <use xlink:href="#wave" transform="translate(960 0) scale(-1 1)"/>
+  <use xlink:href="#star" fill="#ffdf93" transform="translate(86 38) scale(.82)"/>
+  <use xlink:href="#star" fill="#c7adff" transform="translate(261 116) scale(.7)"/>
+  <use xlink:href="#star" fill="#ffdf93" transform="translate(684 46)"/>
+  <use xlink:href="#star" fill="#ffb1d4" transform="translate(858 119) scale(.8)"/>
+  <g fill="#bca2ee">
+    <circle cx="126" cy="111" r="2.5"/><circle cx="239" cy="39" r="3"/>
+    <circle cx="725" cy="110" r="3"/><circle cx="850" cy="34" r="2.5"/>
+  </g>
+  <!-- Fader's headphone cat from desktop/Brand.cs -->
+  <g transform="translate(302 29) scale(2.12)">
+    <path fill="#c7adff" d="M6 29 C3 0 51 -9 50 29 L46 29 C48 -2 8 2 10 29Z"/>
+    <path fill="#ffb1d4" d="M10 26 L11 11 Q12 7 16 10 L24 16 Q28 15 32 16 L40 10 Q44 7 45 12 L46 27 C54 53 2 53 10 26Z"/>
+    <path fill="#d275aa" d="M14 20 L14 13 21 18Z M35 18 L42 13 42 20Z"/>
+    <path fill="#201b2b" d="M17 28 A2 2 0 1 1 21 28 A2 2 0 1 1 17 28 M35 28 A2 2 0 1 1 39 28 A2 2 0 1 1 35 28"/>
+    <path fill="#f17da7" d="M14 34 Q17 30 21 34 Q18 37 14 34 M35 34 Q39 30 42 34 Q39 37 35 34"/>
+    <path fill="none" stroke="#201b2b" stroke-width="1.7" d="M24 32 Q25 36 28 33 Q31 36 32 32"/>
+    <path fill="#c7adff" d="M3 27 Q3 24 7 24 L10 24 Q13 24 13 27 L13 37 Q13 40 9 40 L7 40 Q3 40 3 36Z M43 27 Q43 24 47 24 L49 24 Q53 24 53 27 L53 36 Q53 40 49 40 L47 40 Q43 40 43 37Z"/>
+    <path fill="#ffdf93" d="M48 1 L50 5 L54 7 L50 9 L48 13 L46 9 L42 7 L46 5Z"/>
+  </g>
+  <g fill="none" stroke="#fff8ff" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M442 107V53H475 M442 79H466"/>
+    <path d="M514 69V107 M514 87C514 60 478 60 478 87S514 114 514 87Z"/>
+    <path d="M568 49V107 M568 87C568 60 532 60 532 87S568 114 568 87Z"/>
+    <path d="M587 87H621C621 60 586 60 586 87C586 107 604 112 618 103"/>
+    <path d="M639 69V107 M639 87Q640 68 658 68"/>
+  </g>
+</svg>

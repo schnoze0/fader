@@ -1,8 +1,32 @@
-# Fader
+<h1 align="center">
+  <img src="docs/images/fader.svg" width="100%" alt="Fader">
+</h1>
 
-Fader is a lightweight Windows soundboard and microphone mixer with an optional local voice changer. It’s an alternative to standalone soundboard apps and Voicemod for people who want quick access to their own clips, a compact mixer, and a smaller collection of voice presets.
+<p align="center">
+  <strong>One mic for your voice, your soundboard, and the occasional dragon.</strong><br>
+  Fader is a lightweight alternative to Voicemod and standalone soundboards.<br>
+  Mix your own clips, shape your voice, and send both to your favorite chat app or game.
+</p>
 
-**Tested on Windows 10 and 11, x64 only.** [Download the latest release](https://github.com/schnoze0/fader/releases/latest) · [User guide](Readme.txt) · [Report an issue](https://github.com/schnoze0/fader/issues)
+<p align="center">
+  <a href="https://github.com/schnoze0/fader/releases/latest"><strong>Download Fader</strong></a>
+  &nbsp; · &nbsp; <a href="Readme.txt">User guide</a>
+  &nbsp; · &nbsp; <a href="https://github.com/schnoze0/fader/issues">Report an issue</a><br>
+  <sub>Tested on Windows 10 and 11 · 64-bit only</sub>
+</p>
+
+[![Fader Studio with a 12-band equalizer, live meters, headphone monitoring and two favorite sounds playing](docs/images/studio.png)](docs/images/studio.png)
+
+**Try a soundboard combo.** In this example, <kbd>F1</kbd> loops *Rainy window* under your voice. Tap <kbd>F2</kbd> to play *Level up* over it. Drag the timeline to skip ahead, or press <kbd>Esc</kbd> to stop both. You choose the shortcuts.
+
+<p align="center">
+  <a href="docs/images/voices.png"><img src="docs/images/voices.png" width="49%" alt="Quick voices with the Dragon fantasy preset active on the live microphone"></a>
+  <a href="docs/images/light.png"><img src="docs/images/light.png" width="49%" alt="Fader Studio in the light theme with the Warm equalizer preset"></a>
+</p>
+
+**Change your voice.** Pick *Dragon* under **Quick voices** and turn it on. Your microphone gets the effect while your clips keep their original sound. Use **Loopback** with headphones to hear the mix.
+
+**Make it yours.** Open **Settings → Appearance** to switch themes. The light Studio preview shows the *Warm* EQ preset. Select any screenshot to see it full size.
 
 ## Get started
 
